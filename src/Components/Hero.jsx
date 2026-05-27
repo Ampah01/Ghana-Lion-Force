@@ -1,6 +1,6 @@
 import React from 'react';
 
-export default function Hero({ setIsAiOpen }) {
+export default function Hero() {
   return (
     <header className="relative bg-[#0d0d11] text-white overflow-hidden py-28 lg:py-36 z-10 border-b border-amber-500/10 antialiased selection:bg-amber-500/30">
       
@@ -35,16 +35,16 @@ export default function Hero({ setIsAiOpen }) {
           {/* Action Arrays */}
           <div className="mt-12 flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto sm:max-w-none">
             
-            {/* Primary Action */}
-            <button 
-              onClick={() => setIsAiOpen(true)} 
-              className="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-black text-[11px] font-black uppercase tracking-widest transition-all duration-300 shadow-xl shadow-amber-500/5 text-center flex items-center justify-center gap-3 active:scale-[0.98]"
+            {/* Primary Action: Router Deployment Target */}
+            <a 
+              href="#request-deployment" 
+              className="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-black text-[11px] font-black uppercase tracking-widest transition-all duration-300 shadow-xl shadow-amber-500/10 text-center flex items-center justify-center gap-3 active:scale-[0.98]"
             >
               <svg className="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
               </svg>
-              Consult AI Command Officer
-            </button>
+              Initiate Deployment Protocol
+            </a>
             
             {/* Secondary Action */}
             <a 
