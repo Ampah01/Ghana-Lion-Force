@@ -7,8 +7,8 @@ export default function About() {
         
         {/* Left Column: Mission Narrative */}
         <div className="lg:col-span-7 space-y-6">
-          <span className="text-amber-600 font-black tracking-[0.25em] text-[10px] sm:text-xs uppercase block">
-            Operational Directive
+          <span className="text-amber-600 font-black tracking-[0.25em] text-sm sm:text-sm uppercase block">
+            About Us
           </span>
           
           <h2 className="text-3xl sm:text-5xl font-black tracking-[-0.03em] text-[#0d0d11] leading-[1.1] uppercase">

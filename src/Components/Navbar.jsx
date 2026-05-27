@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-export default function Navbar({ setIsAiOpen }) {
+export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
@@ -28,7 +28,7 @@ export default function Navbar({ setIsAiOpen }) {
           
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8 text-[11px] uppercase font-black tracking-[0.15em]">
-            {['about', 'services', 'why-us', 'faq'].map((link) => (
+            {['about us', 'services', 'why-us', 'faq'].map((link) => (
               <a 
                 key={link}
                 href={`#${link}`} 
@@ -42,16 +42,6 @@ export default function Navbar({ setIsAiOpen }) {
 
           {/* Call To Actions */}
           <div className="hidden md:flex items-center gap-4">
-            <button 
-              onClick={() => setIsAiOpen(true)}
-              className="border border-amber-500/20 bg-amber-500/5 hover:bg-amber-500/10 text-amber-400 px-4 py-2.5 rounded-xl text-[10px] uppercase font-black tracking-wider transition-all duration-200 flex items-center gap-2.5 active:scale-95"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-              </span>
-              AI Command Officer
-            </button>
             <a 
               href="#request-deployment" 
               className="bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-black px-5 py-3 rounded-xl text-[10px] uppercase font-black tracking-wider transition-all duration-300 shadow-md shadow-amber-500/5 active:scale-[0.98]"
@@ -64,7 +54,7 @@ export default function Navbar({ setIsAiOpen }) {
           <div className="md:hidden">
             <button 
               onClick={() => setIsMenuOpen(!isMenuOpen)} 
-              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/5 text-slate-400 hover:text-white focus:outline-none transition-all duration-300"
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/5 border border-white/5 text-slate-400 hover:text-white focus:outline-none transition-all duration-300 cursor-pointer"
               aria-label="Toggle Menu"
             >
               <div className="w-5 h-5 relative flex items-center justify-center">
@@ -92,7 +82,7 @@ export default function Navbar({ setIsAiOpen }) {
         isMenuOpen ? 'opacity-100 scale-y-100 pointer-events-auto' : 'opacity-0 scale-y-95 pointer-events-none'
       }`}>
         <div className="px-5 pt-3 pb-8 space-y-1.5 text-xs uppercase font-black tracking-[0.12em]">
-          {['about', 'services', 'why-us'].map((link) => (
+          {['about', 'services', 'why-us', 'faq'].map((link) => (
             <a 
               key={link}
               href={`#${link}`} 
@@ -103,17 +93,7 @@ export default function Navbar({ setIsAiOpen }) {
             </a>
           ))}
           
-          <div className="pt-4 mt-2 border-t border-white/5 space-y-3">
-            <button 
-              onClick={() => { setIsMenuOpen(false); setIsAiOpen(true); }} 
-              className="w-full px-4 py-3.5 rounded-xl bg-amber-500/5 border border-amber-500/20 text-amber-400 text-left font-black tracking-wider flex items-center gap-2.5 transition-all active:bg-amber-500/10"
-            >
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-              </svg>
-              AI Command Officer
-            </button>
-            
+          <div className="pt-4 mt-2 border-t border-white/5">
             <a 
               href="#request-deployment" 
               onClick={() => setIsMenuOpen(false)} 
